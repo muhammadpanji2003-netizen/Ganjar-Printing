@@ -4,7 +4,7 @@ import Nav from '@/components/Nav';
 import MobileBar from '@/components/MobileBar';
 import { storeWhatsApp } from '@/lib/contact';
 
-const siteUrl = process.env.NEXT_PUBLIC_SITE_URL || 'https://ganjar-printing.vercel.app';
+const siteUrl = process.env.NEXT_PUBLIC_SITE_URL || 'https://youprint.my.id';
 const googleVerification = process.env.NEXT_PUBLIC_GOOGLE_SITE_VERIFICATION;
 
 export const metadata: Metadata = {
