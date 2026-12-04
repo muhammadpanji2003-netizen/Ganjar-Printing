@@ -8,14 +8,14 @@ const siteUrl = process.env.NEXT_PUBLIC_SITE_URL || 'https://youprint.my.id';
 const googleVerification = process.env.NEXT_PUBLIC_GOOGLE_SITE_VERIFICATION;
 
 export const metadata: Metadata = {
-  applicationName: 'Ganjar Printing',
+  applicationName: 'You Print',
   metadataBase: new URL(siteUrl),
   title: {
-    default: 'Ganjar Printing | Percetakan Rawamangun',
-    template: '%s | Ganjar Printing',
+    default: 'You Print | Percetakan Rawamangun',
+    template: '%s | You Print',
   },
   description:
-    'Ganjar Printing melayani kebutuhan percetakan di Rawamangun, Jakarta Timur seperti kartu nama, brosur, flyer, banner, stiker, poster, dan kebutuhan printing lainnya.',
+    'You Print melayani kebutuhan percetakan di Rawamangun, Jakarta Timur seperti kartu nama, brosur, flyer, banner, stiker, poster, dan kebutuhan printing lainnya.',
   keywords: [
     'percetakan Rawamangun',
     'printing Rawamangun',
@@ -48,22 +48,22 @@ export const metadata: Metadata = {
   ],
   alternates: { canonical: '/' },
   category: 'business',
-  creator: 'Ganjar Printing',
-  publisher: 'Ganjar Printing',
+  creator: 'You Print',
+  publisher: 'You Print',
   icons: { icon: '/icon.png', shortcut: '/icon.png', apple: '/icon.png' },
   openGraph: {
     type: 'website',
     locale: 'id_ID',
     url: siteUrl,
-    siteName: 'Ganjar Printing',
-    title: 'Ganjar Printing | Percetakan Rawamangun',
+    siteName: 'You Print',
+    title: 'You Print | Percetakan Rawamangun',
     description:
       'Percetakan di Rawamangun, Jakarta Timur untuk kebutuhan personal, bisnis, promosi, sekolah, dan acara.',
     images: [{ url: '/ganjar-logo.png', alt: 'Ganjar Printing' }],
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Ganjar Printing | Percetakan Rawamangun',
+    title: 'You Print | Percetakan Rawamangun',
     description: 'Percetakan Rawamangun, Jakarta Timur. Cetak cepat dan rapi untuk kebutuhan bisnis, promosi, sekolah, acara, dan personal.',
     images: ['/ganjar-logo.png'],
   },
@@ -89,7 +89,7 @@ const organizationJsonLd = {
   '@context': 'https://schema.org',
   '@type': 'Organization',
   '@id': `${siteUrl}/#organization`,
-  name: 'Ganjar Printing',
+  name: 'You Print',
   url: `${siteUrl}/`,
   logo: {
     '@type': 'ImageObject',
@@ -102,7 +102,7 @@ const organizationJsonLd = {
 const localBusinessJsonLd = {
   '@context': 'https://schema.org',
   '@type': ['LocalBusiness', 'ProfessionalService'],
-  name: 'Ganjar Printing',
+  name: 'You Print',
   url: siteUrl,
   logo: `${siteUrl}/ganjar-logo.png`,
   image: `${siteUrl}/ganjar-logo.png`,
