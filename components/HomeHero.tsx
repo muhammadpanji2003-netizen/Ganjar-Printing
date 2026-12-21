@@ -41,6 +41,70 @@ export default function HomeHero(){
   const s=slides[index] || fallbackSlides[0];
 
   return <section className="v19HeroWrap v10HeroWrap v103HeroWrap v1033FullHeroWrap">
+    <style>{`
+      .ypHeroActions {
+        position: absolute;
+        left: 20px;
+        bottom: 20px;
+        z-index: 15;
+        display: flex;
+        flex-wrap: wrap;
+        gap: 10px;
+        align-items: center;
+      }
+      .ypHeroWaBtn {
+        position: static !important;
+        margin: 0 !important;
+      }
+      .ypHeroMapsBtn {
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+        background-color: #ffffff;
+        color: #0f172a;
+        padding: 10px 18px;
+        border-radius: 9999px;
+        font-weight: 600;
+        font-size: 14px;
+        line-height: 1.2;
+        text-decoration: none;
+        box-shadow: 0 6px 18px rgba(15, 23, 42, 0.16);
+        border: 1px solid #e2e8f0;
+        white-space: nowrap;
+      }
+      .ypHeroMapsBtn svg {
+        width: 18px;
+        height: 18px;
+        flex-shrink: 0;
+      }
+      @media (max-width: 640px) {
+        .ypHeroActions {
+          left: 10px;
+          bottom: 10px;
+          gap: 6px;
+        }
+        .ypHeroWaBtn {
+          padding: 5px 10px !important;
+          font-size: 10px !important;
+          gap: 4px !important;
+          min-height: unset !important;
+        }
+        .ypHeroWaBtn svg {
+          width: 12px !important;
+          height: 12px !important;
+        }
+        .ypHeroMapsBtn {
+          padding: 5px 10px;
+          font-size: 10px;
+          gap: 4px;
+        }
+        .ypHeroMapsBtn svg {
+          width: 12px;
+          height: 12px;
+        }
+      }
+    `}</style>
+
     <div className="v10HeroShell v1033FullHeroShell">
       <div className="v19HeroCard v10HeroCard v103HeroCard v1033FullHeroCard">
         <img
@@ -50,21 +114,9 @@ export default function HomeHero(){
           alt={s.title || 'Slide Youprint Percetakan Rawamangun'}
         />
 
-        <div
-          style={{
-            position: 'absolute',
-            left: '20px',
-            bottom: '20px',
-            zIndex: 15,
-            display: 'flex',
-            flexWrap: 'wrap',
-            gap: '10px',
-            alignItems: 'center'
-          }}
-        >
+        <div className="ypHeroActions">
           <a
-            className="v1033HeroWhatsApp"
-            style={{ position: 'static', margin: 0 }}
+            className="v1033HeroWhatsApp ypHeroWaBtn"
             href={whatsappUrl('Halo Youprint, saya ingin bertanya dan konsultasi kebutuhan cetak.')}
             target="_blank"
             rel="noreferrer"
@@ -74,25 +126,12 @@ export default function HomeHero(){
           </a>
 
           <a
-            href="https://share.google/d1TjNzEc0ADoTLPHL"
+            className="ypHeroMapsBtn"
+            href="https://share.google"
             target="_blank"
             rel="noreferrer"
-            style={{
-              display: 'inline-flex',
-              alignItems: 'center',
-              gap: '8px',
-              backgroundColor: '#ffffff',
-              color: '#0f172a',
-              padding: '10px 18px',
-              borderRadius: '9999px',
-              fontWeight: 600,
-              fontSize: '14px',
-              textDecoration: 'none',
-              boxShadow: '0 6px 18px rgba(15, 23, 42, 0.16)',
-              border: '1px solid #e2e8f0'
-            }}
           >
-            <MapPin size={18} color="#ea4335" />
+            <MapPin color="#ea4335" />
             <span>Lokasi Google Maps</span>
           </a>
         </div>
