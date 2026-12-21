@@ -1,7 +1,6 @@
 import Link from 'next/link';
 import ProductGrid from '@/components/ProductGrid';
 import HomeHero from '@/components/HomeHero';
-import HomeCategories from '@/components/HomeCategories';
 import { ArrowRight, BadgeCheck, Clock3, CreditCard, Headphones, MessageCircle, PackageCheck, Tags, Truck } from 'lucide-react';
 import { whatsappUrl } from '@/lib/contact';
 
@@ -23,8 +22,6 @@ const payments = [
 export default function Home(){
   return <main className="homeV19">
     <HomeHero/>
-
-    <HomeCategories/>
 
     <section className="v19Products"><div className="container">
       <div className="v19SectionHead"><div><h2>Produk Unggulan</h2><p>Pilihan produk favorit dengan kualitas terbaik.</p></div><Link href="/katalog">Lihat Semua <ArrowRight/></Link></div>
