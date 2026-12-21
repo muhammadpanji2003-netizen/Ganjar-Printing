@@ -29,11 +29,11 @@ export default function Home(){
     </div></section>
 
     <section className="v19Cta"><div className="container"><div className="v19CtaCard">
-      <div><h2>Cetak Apa Saja,<br/>Lebih Mudah di Ganjar Printing</h2><p>Satu tempat untuk semua kebutuhan cetak Anda.</p><div className="v19CtaTrust"><span><BadgeCheck/>Desain Dibantu</span><span><Clock3/>Proses Cepat</span><span><PackageCheck/>Kualitas Terjamin</span></div><a href={whatsappUrl('Halo Ganjar Printing, saya ingin konsultasi kebutuhan cetak.')} target="_blank" rel="noreferrer"><MessageCircle/>Pesan via WhatsApp</a></div>
+      <div><h2>Cetak Apa Saja,<br/>Lebih Mudah di YouPrint</h2><p>Satu tempat untuk semua kebutuhan cetak Anda.</p><div className="v19CtaTrust"><span><BadgeCheck/>Desain Dibantu</span><span><Clock3/>Proses Cepat</span><span><PackageCheck/>Kualitas Terjamin</span></div><a href={whatsappUrl('Halo Ganjar Printing, saya ingin konsultasi kebutuhan cetak.')} target="_blank" rel="noreferrer"><MessageCircle/>Pesan via WhatsApp</a></div>
       <div className="v19BagArt"><img src="/ganjar-logo.png" alt="Ganjar Printing"/><b>Print<br/>Your<br/>Ideas</b></div>
     </div></div></section>
 
-    <section className="v19Why"><div className="container"><h2>Kenapa Pilih Ganjar Printing?</h2><div className="v19WhyGrid">
+    <section className="v19Why"><div className="container"><h2>Kenapa Pilih YouPrint?</h2><div className="v19WhyGrid">
       <article><BadgeCheck/><b>Kualitas Terbaik</b><p>Hasil cetak tajam dan warna akurat.</p></article>
       <article><Clock3/><b>Proses Cepat</b><p>Pengerjaan tepat waktu.</p></article>
       <article><Tags/><b>Harga Bersahabat</b><p>Kualitas terbaik dengan harga terjangkau.</p></article>
@@ -52,6 +52,6 @@ export default function Home(){
       <article><div className="v19LogTitle"><CreditCard/><div><h3>Metode Pembayaran</h3><p>Mudah, aman, dan fleksibel.</p></div></div><div className="v19BrandGrid payments">{payments.map(x=><span key={x.name} className="brandLogoCard"><img src={x.logo} alt={`${x.name} logo`} loading="lazy"/><small>{x.name}</small></span>)}</div></article>
     </div></section>
 
-    <section id="tentang" className="v19About"><div className="container"><div><span>TENTANG GANJAR PRINTING</span><h2>Ide Anda, kami bantu jadi cetakan yang rapi dan bermakna.</h2></div><p>Ganjar Printing melayani kebutuhan printing personal, usaha, sekolah, acara, dan promosi di Rawamangun, Jakarta Timur. Pemesanan dapat dilakukan langsung melalui WhatsApp atau datang ke lokasi kami.</p></div></section>
+    <section id="tentang" className="v19About"><div className="container"><div><span>TENTANG YOUPRINT</span><h2>Ide Anda, kami bantu jadi cetakan yang rapi dan bermakna.</h2></div><p>Ganjar Printing melayani kebutuhan printing personal, usaha, sekolah, acara, dan promosi di Rawamangun, Jakarta Timur. Pemesanan dapat dilakukan langsung melalui WhatsApp atau datang ke lokasi kami.</p></div></section>
   </main>
 }
