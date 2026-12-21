@@ -1,22 +1,22 @@
 'use client';
 
 import { useEffect, useMemo, useState } from 'react';
-import { ChevronLeft, ChevronRight, MessageCircle } from 'lucide-react';
+import { ChevronLeft, ChevronRight, MapPin, MessageCircle } from 'lucide-react';
 import { whatsappUrl } from '@/lib/contact';
 import { getHeroSlides } from '@/lib/store';
 import type { HeroSlide } from '@/lib/types';
 
 const fallbackSlides: HeroSlide[] = [
   {
-    id:'fallback-1', title:'Ganjar Printing', description:'',
+    id:'fallback-1', title:'Youprint - Percetakan Rawamangun', description:'',
     image:'/categories/business-card.webp', active:true, sortOrder:1
   },
   {
-    id:'fallback-2', title:'Ganjar Printing', description:'',
+    id:'fallback-2', title:'Youprint - Percetakan Rawamangun', description:'',
     image:'/categories/banner.webp', active:true, sortOrder:2
   },
   {
-    id:'fallback-3', title:'Ganjar Printing', description:'',
+    id:'fallback-3', title:'Youprint - Percetakan Rawamangun', description:'',
     image:'/categories/brochure.webp', active:true, sortOrder:3
   }
 ];
@@ -47,18 +47,55 @@ export default function HomeHero(){
           key={`${s.id}-${index}`}
           className="v1033FullHeroImage"
           src={s.image}
-          alt={s.title || 'Slide Ganjar Printing'}
+          alt={s.title || 'Slide Youprint Percetakan Rawamangun'}
         />
 
-        <a
-          className="v1033HeroWhatsApp"
-          href={whatsappUrl('Halo Ganjar Printing, saya ingin bertanya dan konsultasi kebutuhan cetak.')}
-          target="_blank"
-          rel="noreferrer"
+        <div
+          style={{
+            position: 'absolute',
+            left: '20px',
+            bottom: '20px',
+            zIndex: 15,
+            display: 'flex',
+            flexWrap: 'wrap',
+            gap: '10px',
+            alignItems: 'center'
+          }}
         >
-          <MessageCircle/>
-          <span>Tanya via WhatsApp</span>
-        </a>
+          <a
+            className="v1033HeroWhatsApp"
+            style={{ position: 'static', margin: 0 }}
+            href={whatsappUrl('Halo Youprint, saya ingin bertanya dan konsultasi kebutuhan cetak.')}
+            target="_blank"
+            rel="noreferrer"
+          >
+            <MessageCircle/>
+            <span>Tanya via WhatsApp</span>
+          </a>
+
+          <a
+            href="https://share.google/d1TjNzEc0ADoTLPHL"
+            target="_blank"
+            rel="noreferrer"
+            style={{
+              display: 'inline-flex',
+              alignItems: 'center',
+              gap: '8px',
+              backgroundColor: '#ffffff',
+              color: '#0f172a',
+              padding: '10px 18px',
+              borderRadius: '9999px',
+              fontWeight: 600,
+              fontSize: '14px',
+              textDecoration: 'none',
+              boxShadow: '0 6px 18px rgba(15, 23, 42, 0.16)',
+              border: '1px solid #e2e8f0'
+            }}
+          >
+            <MapPin size={18} color="#ea4335" />
+            <span>Lokasi Google Maps</span>
+          </a>
+        </div>
 
         {slides.length>1&&<button className="v19Arrow left v1033FullArrow" onClick={()=>go(index-1)} aria-label="Slide sebelumnya"><ChevronLeft/></button>}
         {slides.length>1&&<button className="v19Arrow right v1033FullArrow" onClick={()=>go(index+1)} aria-label="Slide berikutnya"><ChevronRight/></button>}
